@@ -7,17 +7,23 @@ body {
 }
 
 
-.container {
+.profile container {
     display: grid;
-    gap:20px;
+    grid-template-rows:2fr 1fr;
+    gap:10px;
+    width:600px
+    margin:auto
 }
 
 /* Top section */
 .top-section {
-    display:grid;
-    grid-template-columns: 150p 1fr;
-    gap:20px;
+    background: lightblue;
+    border: 2px solid black;
+    border-radius: 15px;
+    display:flex;
     align-items:center;
+    justify-content: space-around;
+    padding: 20px;
 }
 
 
@@ -26,7 +32,7 @@ body {
     height:150px;
     border-radius: 50%; /* this makes a circle */
     background-color:beige;
-    overflow:hidden;
+    object-fit:cover;
 }
 
 
